@@ -48,7 +48,20 @@
       "heading": "Liverpool v Tottenham Hotspur",
       "kickoff": "SAT 19 DEC 17:30",
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
-      "items": {}
+      "items": {
+        "additional members sale registration": {
+          "statusSlug": "register-soon",
+          "statusLabel": "REGISTER SOON",
+          "when": "2026-12-08T11:00",
+          "title": "Additional Members Sale Registration"
+        },
+        "additional members sale": {
+          "statusSlug": "on-sale-soon",
+          "statusLabel": "ON SALE SOON",
+          "when": "2026-12-14T11:00",
+          "title": "Additional Members Sale"
+        }
+      }
     },
     "liverpool-v-coventry-english-premier-league-20270201": {
       "heading": "Liverpool v Coventry City",
