@@ -1,24 +1,5 @@
 {
   "matches": {
-    "liverpool-v-sunderland-english-premier-league-20261202": {
-      "heading": "Liverpool v Sunderland",
-      "kickoff": "WED 2 DEC 19:30",
-      "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-sunderland-english-premier-league-20261202",
-      "items": {
-        "additional members sale registration": {
-          "statusSlug": "registration-ended",
-          "statusLabel": "REGISTRATION ENDED",
-          "when": "2026-11-17T11:00",
-          "title": "Additional Members Sale Registration"
-        },
-        "additional members sale": {
-          "statusSlug": "buy-now",
-          "statusLabel": "BUY NOW",
-          "when": "2026-11-23T11:00",
-          "title": "Additional Members Sale"
-        }
-      }
-    },
     "liverpool-v-leeds-2026-27": {
       "heading": "Liverpool v Leeds United",
       "kickoff": "SAT 12 DEC 15:00",
@@ -77,8 +58,6 @@
     }
   },
   "sentAlerts": {
-    "liverpool-v-sunderland-english-premier-league-20261202::additional members sale registration::lead1440": "2026-11-16T11:03:23.299Z",
-    "liverpool-v-sunderland-english-premier-league-20261202::additional members sale::lead1440": "2026-11-22T17:37:58.593Z",
     "liverpool-v-leeds-2026-27::additional members sale registration::lead1440": "2026-11-29T18:47:18.604Z"
   },
   "lastHeartbeat": "2026-11-26T23:08:16.484Z"
