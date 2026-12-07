@@ -1,24 +1,5 @@
 {
   "matches": {
-    "liverpool-v-leeds-2026-27": {
-      "heading": "Liverpool v Leeds United",
-      "kickoff": "SAT 12 DEC 15:00",
-      "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-leeds-2026-27",
-      "items": {
-        "additional members sale registration": {
-          "statusSlug": "registration-ended",
-          "statusLabel": "REGISTRATION ENDED",
-          "when": "2026-11-30T11:00",
-          "title": "Additional Members Sale Registration"
-        },
-        "additional members sale": {
-          "statusSlug": "on-sale-soon",
-          "statusLabel": "ON SALE SOON",
-          "when": "2026-12-07T11:00",
-          "title": "Additional Members Sale"
-        }
-      }
-    },
     "liverpool-v-bournemouth-english-league-cup-20261216": {
       "heading": "Liverpool v Bournemouth",
       "kickoff": "WED 16 DEC 20:00",
@@ -55,11 +36,35 @@
       "kickoff": "SAT 16 JAN 15:00",
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27",
       "items": {}
+    },
+    "liverpool-v-fc-porto-uefa-champions-league-20261209": {
+      "heading": "Liverpool v FC Porto",
+      "kickoff": "WED 9 DEC 20:00",
+      "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-fc-porto-uefa-champions-league-20261209",
+      "items": {}
+    },
+    "liverpool-v-leeds-united-english-premier-league-20261212": {
+      "heading": "Liverpool v Leeds United",
+      "kickoff": "SAT 12 DEC 15:00",
+      "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-leeds-united-english-premier-league-20261212",
+      "items": {
+        "additional members sale registration": {
+          "statusSlug": "registration-ended",
+          "statusLabel": "REGISTRATION ENDED",
+          "when": "2026-11-30T11:00",
+          "title": "Additional Members Sale Registration"
+        },
+        "additional members sale": {
+          "statusSlug": "buy-now",
+          "statusLabel": "BUY NOW",
+          "when": "2026-12-07T11:00",
+          "title": "Additional Members Sale"
+        }
+      }
     }
   },
   "sentAlerts": {
-    "liverpool-v-leeds-2026-27::additional members sale registration::lead1440": "2026-11-29T18:47:18.604Z",
-    "liverpool-v-leeds-2026-27::additional members sale::lead1440": "2026-12-06T18:57:25.799Z"
+    "liverpool-v-tottenham-hotspur-english-premier-league-20261219::additional members sale registration::lead1440": "2026-12-07T22:50:56.038Z"
   },
   "lastHeartbeat": "2026-12-04T07:23:00.994Z"
 }
