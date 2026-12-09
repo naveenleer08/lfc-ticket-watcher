@@ -12,8 +12,8 @@
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
       "items": {
         "additional members sale registration": {
-          "statusSlug": "register-now",
-          "statusLabel": "REGISTER NOW",
+          "statusSlug": "registration-ended",
+          "statusLabel": "REGISTRATION ENDED",
           "when": "2026-12-08T11:00",
           "title": "Additional Members Sale Registration"
         },
@@ -29,7 +29,20 @@
       "heading": "Liverpool v Coventry City",
       "kickoff": "SAT 2 JAN 15:00",
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
-      "items": {}
+      "items": {
+        "additional members sale registration": {
+          "statusSlug": "register-soon",
+          "statusLabel": "REGISTER SOON",
+          "when": "2026-12-16T11:00",
+          "title": "Additional Members Sale Registration"
+        },
+        "additional members sale": {
+          "statusSlug": "on-sale-soon",
+          "statusLabel": "ON SALE SOON",
+          "when": "2026-12-23T11:00",
+          "title": "Additional Members Sale"
+        }
+      }
     },
     "liverpool-v-crystal-palace-2026-27": {
       "heading": "Liverpool v Crystal Palace",
