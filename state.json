@@ -12,8 +12,8 @@
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
       "items": {
         "additional members sale registration": {
-          "statusSlug": "register-soon",
-          "statusLabel": "REGISTER SOON",
+          "statusSlug": "register-now",
+          "statusLabel": "REGISTER NOW",
           "when": "2026-12-16T11:00",
           "title": "Additional Members Sale Registration"
         },
@@ -46,7 +46,8 @@
     }
   },
   "sentAlerts": {
-    "liverpool-v-coventry-english-premier-league-20270201::additional members sale registration::lead1440": "2026-12-15T13:22:58.135Z"
+    "liverpool-v-coventry-english-premier-league-20270201::additional members sale registration::lead1440": "2026-12-15T13:22:58.135Z",
+    "liverpool-v-tottenham-hotspur-english-premier-league-20261219::additional members sale::lead1440": "2026-12-16T17:35:46.127Z"
   },
   "lastHeartbeat": "2026-12-11T15:56:05.154Z"
 }
