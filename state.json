@@ -6,8 +6,8 @@
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
       "items": {
         "additional members sale registration": {
-          "statusSlug": "register-now",
-          "statusLabel": "REGISTER NOW",
+          "statusSlug": "registration-ended",
+          "statusLabel": "REGISTRATION ENDED",
           "when": "2026-12-16T11:00",
           "title": "Additional Members Sale Registration"
         },
@@ -31,9 +31,9 @@
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
       "items": {
         "additional members sale": {
-          "statusSlug": "buy-now",
-          "statusLabel": "BUY NOW",
-          "when": "2026-12-17T08:15",
+          "statusSlug": "on-sale-soon",
+          "statusLabel": "ON SALE SOON",
+          "when": "2026-12-18T15:00",
           "title": "Additional Members Sale"
         }
       }
