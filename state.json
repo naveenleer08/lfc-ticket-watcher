@@ -1,11 +1,5 @@
 {
   "matches": {
-    "liverpool-v-bournemouth-english-league-cup-20261216": {
-      "heading": "Liverpool v Bournemouth",
-      "kickoff": "WED 16 DEC 20:00",
-      "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-bournemouth-english-league-cup-20261216",
-      "items": {}
-    },
     "liverpool-v-coventry-english-premier-league-20270201": {
       "heading": "Liverpool v Coventry City",
       "kickoff": "SAT 2 JAN 15:00",
@@ -37,8 +31,8 @@
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
       "items": {
         "additional members sale": {
-          "statusSlug": "on-sale-soon",
-          "statusLabel": "ON SALE SOON",
+          "statusSlug": "buy-now",
+          "statusLabel": "BUY NOW",
           "when": "2026-12-17T08:15",
           "title": "Additional Members Sale"
         }
