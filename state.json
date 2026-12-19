@@ -24,25 +24,10 @@
       "kickoff": "SAT 16 JAN 15:00",
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27",
       "items": {}
-    },
-    "liverpool-v-tottenham-hotspur-english-premier-league-20261219": {
-      "heading": "Liverpool v Tottenham Hotspur",
-      "kickoff": "SAT 19 DEC 17:30",
-      "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
-      "items": {
-        "additional members sale": {
-          "statusSlug": "buy-now",
-          "statusLabel": "BUY NOW",
-          "when": "2026-12-19T12:30",
-          "title": "Additional Members Sale"
-        }
-      }
     }
   },
   "sentAlerts": {
-    "liverpool-v-coventry-english-premier-league-20270201::additional members sale registration::lead1440": "2026-12-15T13:22:58.135Z",
-    "liverpool-v-tottenham-hotspur-english-premier-league-20261219::additional members sale::lead1440": "2026-12-16T17:35:46.127Z",
-    "liverpool-v-tottenham-hotspur-english-premier-league-20261219::additional members sale::lead60": "2026-12-18T10:47:20.926Z"
+    "liverpool-v-coventry-english-premier-league-20270201::additional members sale registration::lead1440": "2026-12-15T13:22:58.135Z"
   },
-  "lastHeartbeat": "2026-12-11T15:56:05.154Z"
+  "lastHeartbeat": "2026-12-19T19:12:20.167Z"
 }
