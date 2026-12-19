@@ -31,9 +31,9 @@
       "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
       "items": {
         "additional members sale": {
-          "statusSlug": "sale-ended",
-          "statusLabel": "SALE ENDED",
-          "when": "2026-12-18T11:00",
+          "statusSlug": "buy-now",
+          "statusLabel": "BUY NOW",
+          "when": "2026-12-19T12:30",
           "title": "Additional Members Sale"
         }
       }
